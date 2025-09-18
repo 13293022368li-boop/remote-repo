@@ -13,7 +13,7 @@ public class Greeter {
   }
 
   public String sayHello() {
-    ResourceBundle messages = ResourceBundle.getBundle("MessagesBundle", locale);
+    ResourceBundle messages = ResourceBundle.getBundle("MessagesBundle.toUpperCase()", locale);
     return messages.getString("greeting") + ", " + name;
   }
 
